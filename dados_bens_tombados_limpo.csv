@@ -1,0 +1,172 @@
+﻿id,nome,categoria,bairro,ano_tombamento,esfera,situacao
+1,Casarão de São José (1),Conjunto Urbano,Meireles,1960,Municipal,Regular
+2,Casarão de Aldeota (2),Imaterial,Benfica,1960,Federal,Regular
+3,Igreja de São José (3),Conjunto Urbano,Fátima,1961,Federal,Bom
+4,Teatro Fátima (4),Imaterial,Varjota,1963,Municipal,Regular
+5,Farol de Benfica (5),Imóvel,Bom Jardim,1963,Municipal,Bom
+6,Palacete Santo Antônio (6),Conjunto Urbano,Bom Jardim,1964,Estadual,Bom
+7,Casarão de Nossa Senhora da Assunção (7),Natural,Maraponga,1964,Estadual,Bom
+8,Mercado de Santa Luzia (8),Móvel,Fátima,1965,Municipal,Bom
+9,Palacete Nossa Senhora da Assunção (9),Imaterial,Maraponga,1965,Estadual,Regular
+10,Teatro Fátima (10),Conjunto Urbano,Bom Jardim,1966,Estadual,Bom
+11,Casarão de São Pedro (11),Imóvel,Varjota,1966,Estadual,Bom
+12,Casa de São Pedro (12),Natural,Praia de Iracema,1967,Municipal,Bom
+13,Mercado de Fátima (13),Imóvel,Parangaba,1968,Federal,Degradado
+14,Fortim de Parangaba (14),Conjunto Urbano,Otávio Bonfim,1968,Estadual,Regular
+15,Casa de Fátima (15),Natural,Maraponga,1969,Municipal,Regular
+16,Palacete Dragão do Mar (16),Imaterial,Antônio Bezerra,1972,Estadual,Bom
+17,Farol de General Sampaio (17),Móvel,Aldeota,1974,Estadual,Degradado
+18,Fortim de Iracema (18),Imaterial,Jacarecanga,1974,Federal,Regular
+19,Museu de General Sampaio (19),Conjunto Urbano,Fátima,1975,Estadual,Bom
+20,Casarão de Santa Luzia (20),Imóvel,Aldeota,1975,Federal,Bom
+21,Fortim de Santa Luzia (21),Imaterial,Benfica,1975,Estadual,Regular
+22,Palacete Benfica (22),Imaterial,Jacarecanga,1975,Federal,Degradado
+23,Casa de Fátima (23),Imaterial,Bom Jardim,1976,Estadual,Bom
+24,Casarão de Dragão do Mar (24),Móvel,Centro,1977,Federal,Bom
+25,Mercado de Parangaba (25),Imaterial,Benfica,1977,Federal,Regular
+26,Mercado de São Pedro (26),Imaterial,Meireles,1977,Municipal,Regular
+27,Fortim de Parangaba (27),Imaterial,Centro,1978,Federal,Degradado
+28,Praça Mucuripe (28),Natural,Maraponga,1978,Estadual,Bom
+29,Teatro São José (29),Imaterial,Benfica,1978,Municipal,Bom
+30,Casarão de Santa Luzia (30),Conjunto Urbano,Aldeota,1979,Federal,Regular
+31,Farol de Parangaba (31),Imaterial,Maraponga,1979,Federal,Bom
+32,Palacete Iracema (32),Conjunto Urbano,Antônio Bezerra,1979,Estadual,Degradado
+33,Palacete Aldeota (33),Móvel,Fátima,1979,Estadual,Regular
+34,Teatro Iracema (34),Imóvel,Parangaba,1980,Federal,Bom
+35,Museu de Iracema (35),Imóvel,Meireles,1981,Municipal,Bom
+36,Igreja de São Pedro (36),Imaterial,Meireles,1981,Estadual,Bom
+37,Teatro Parangaba (37),Imaterial,Parangaba,1982,Estadual,Bom
+38,Teatro Santa Luzia (38),Móvel,Meireles,1982,Municipal,Bom
+39,Casarão de Aldeota (39),Móvel,Varjota,1982,Estadual,Bom
+40,Igreja de Aldeota (40),Imóvel,Centro,1982,Estadual,Regular
+41,Casarão de Iracema (41),Imaterial,Otávio Bonfim,1983,Municipal,Bom
+42,Palacete São Francisco (42),Conjunto Urbano,Maraponga,1983,Municipal,Bom
+43,Farol de Santa Luzia (43),Imaterial,Benfica,1983,Municipal,Degradado
+44,Casarão de Nossa Senhora do Perpétuo Socorro (44),Conjunto Urbano,Aldeota,1984,Estadual,Regular
+45,Farol de Iracema (45),Imóvel,Aldeota,1985,Estadual,Degradado
+46,Igreja de General Sampaio (46),Móvel,Jacarecanga,1985,Estadual,Bom
+47,Cemitério de Aldeota (47),Conjunto Urbano,Meireles,1985,Estadual,Regular
+48,Teatro São José (48),Imaterial,Centro,1985,Federal,Regular
+49,Igreja de São José (49),Imaterial,Maraponga,1986,Federal,Regular
+50,Fortim de São José (50),Imóvel,Maraponga,1986,Municipal,Degradado
+51,Casarão de Benfica (51),Conjunto Urbano,Varjota,1986,Municipal,Bom
+52,Museu de Benfica (52),Imóvel,Varjota,1987,Federal,Bom
+53,Museu de Benfica (53),Natural,Meireles,1987,Federal,Regular
+54,Teatro Dragão do Mar (54),Natural,Otávio Bonfim,1988,Estadual,Bom
+55,Casarão de São José (55),Imaterial,Benfica,1988,Municipal,Bom
+56,Cemitério de Iracema (56),Conjunto Urbano,Praia de Iracema,1988,Municipal,Regular
+57,Praça Dragão do Mar (57),Imaterial,Antônio Bezerra,1989,Estadual,Bom
+58,Museu de Santa Luzia (58),Imóvel,Messejana,1989,Federal,Regular
+59,Casa de Nossa Senhora da Assunção (59),Conjunto Urbano,Jacarecanga,1990,Municipal,Degradado
+60,Casarão de Fátima (60),Natural,Jacarecanga,1990,Federal,Regular
+61,Teatro Fátima (61),Natural,Fátima,1990,Estadual,Bom
+62,Mercado de Nossa Senhora do Perpétuo Socorro (62),Imóvel,Benfica,1990,Federal,Degradado
+63,Mercado de São José (63),Conjunto Urbano,Messejana,1991,Estadual,Bom
+64,Fortim de Fátima (64),Móvel,Fátima,1991,Municipal,Bom
+65,Casarão de Nossa Senhora da Assunção (65),Conjunto Urbano,Fátima,1991,Municipal,Degradado
+66,Praça Benfica (66),Móvel,Aldeota,1991,Municipal,Regular
+67,Mercado de Santo Antônio (67),Imóvel,Praia de Iracema,1991,Municipal,Degradado
+68,Casa de Nossa Senhora da Assunção (68),Imaterial,Maraponga,1992,Estadual,Bom
+69,Museu de Fátima (69),Conjunto Urbano,Maraponga,1992,Municipal,Bom
+70,Fortim de Nossa Senhora do Perpétuo Socorro (70),Conjunto Urbano,Antônio Bezerra,1992,Estadual,Bom
+71,Casa de São Pedro (71),Conjunto Urbano,Jacarecanga,1993,Municipal,Regular
+72,Casarão de General Sampaio (72),Móvel,Meireles,1993,Municipal,Degradado
+73,Farol de Santo Antônio (73),Conjunto Urbano,Meireles,1993,Municipal,Bom
+74,Casa de Iracema (74),Natural,Maraponga,1993,Municipal,Bom
+75,Mercado de Santo Antônio (75),Móvel,Messejana,1993,Federal,Regular
+76,Igreja de Nossa Senhora da Assunção (76),Natural,Aldeota,1994,Federal,Degradado
+77,Mercado de São José (77),Móvel,Praia de Iracema,1994,Federal,Bom
+78,Praça General Sampaio (78),Imaterial,Benfica,1994,Estadual,Regular
+79,Museu de Iracema (79),Móvel,Centro,1994,Federal,Bom
+80,Casa de Fátima (80),Conjunto Urbano,Praia de Iracema,1995,Estadual,Degradado
+81,Casarão de Aldeota (81),Imaterial,Praia de Iracema,1995,Federal,Degradado
+82,Casarão de Fátima (82),Imaterial,Jacarecanga,1995,Federal,Degradado
+83,Palacete Santo Antônio (83),Natural,Fátima,1995,Municipal,Bom
+84,Teatro General Sampaio (84),Móvel,Messejana,1995,Federal,Regular
+85,Fortim de Benfica (85),Móvel,Fátima,1995,Municipal,Regular
+86,Mercado de Iracema (86),Imaterial,Parangaba,1996,Federal,Bom
+87,Praça Mucuripe (87),Conjunto Urbano,Fátima,1996,Estadual,Bom
+88,Fortim de Aldeota (88),Imaterial,Messejana,1996,Federal,Bom
+89,Museu de Santo Antônio (89),Conjunto Urbano,Messejana,1996,Estadual,Bom
+90,Teatro São Francisco (90),Conjunto Urbano,Otávio Bonfim,1997,Federal,Bom
+91,Casarão de Mucuripe (91),Imaterial,Meireles,1997,Federal,Bom
+92,Palacete Mucuripe (92),Conjunto Urbano,Messejana,1997,Federal,Bom
+93,Casarão de Santa Luzia (93),Conjunto Urbano,Bom Jardim,1998,Federal,Bom
+94,Cemitério de Mucuripe (94),Conjunto Urbano,Maraponga,1998,Municipal,Bom
+95,Fortim de Santa Luzia (95),Imaterial,Fátima,1999,Federal,Bom
+96,Praça Santa Luzia (96),Imaterial,Maraponga,1999,Federal,Degradado
+97,Cemitério de General Sampaio (97),Imaterial,Otávio Bonfim,1999,Municipal,Regular
+98,Farol de Mucuripe (98),Conjunto Urbano,Maraponga,1999,Federal,Bom
+99,Mercado de Santa Luzia (99),Móvel,Messejana,1999,Municipal,Regular
+100,Farol de Nossa Senhora da Assunção (100),Conjunto Urbano,Jacarecanga,2000,Estadual,Regular
+101,Praça Nossa Senhora do Perpétuo Socorro (101),Conjunto Urbano,Aldeota,2000,Municipal,Regular
+102,Palacete Fátima (102),Conjunto Urbano,Benfica,2000,Estadual,Bom
+103,Palacete Santo Antônio (103),Móvel,Centro,2000,Municipal,Regular
+104,Palacete Nossa Senhora do Perpétuo Socorro (104),Imóvel,Maraponga,2001,Federal,Regular
+105,Palacete Mucuripe (105),Natural,Jacarecanga,2001,Estadual,Bom
+106,Palacete Parangaba (106),Imaterial,Bom Jardim,2001,Federal,Regular
+107,Teatro Mucuripe (107),Móvel,Otávio Bonfim,2001,Municipal,Bom
+108,Palacete Santo Antônio (108),Móvel,Antônio Bezerra,2001,Municipal,Regular
+109,Fortim de Benfica (109),Móvel,Parangaba,2002,Federal,Regular
+110,Casa de São José (110),Móvel,Aldeota,2002,Estadual,Bom
+111,Fortim de São José (111),Natural,Meireles,2002,Estadual,Bom
+112,Praça Santo Antônio (112),Móvel,Jacarecanga,2002,Estadual,Regular
+113,Mercado de São Pedro (113),Imóvel,Antônio Bezerra,2002,Federal,Bom
+114,Praça Iracema (114),Imóvel,Bom Jardim,2003,Municipal,Regular
+115,Teatro Iracema (115),Imaterial,Aldeota,2003,Municipal,Regular
+116,Farol de Aldeota (116),Conjunto Urbano,Otávio Bonfim,2004,Federal,Bom
+117,Mercado de Santa Luzia (117),Imaterial,Parangaba,2004,Federal,Bom
+118,Casarão de Santa Luzia (118),Natural,Benfica,2004,Federal,Regular
+119,Mercado de Benfica (119),Móvel,Varjota,2005,Federal,Regular
+120,Casarão de Benfica (120),Conjunto Urbano,Benfica,2006,Federal,Regular
+121,Mercado de São Pedro (121),Imóvel,Bom Jardim,2006,Federal,Regular
+122,Praça Parangaba (122),Natural,Benfica,2007,Federal,Bom
+123,Igreja de São Pedro (123),Móvel,Benfica,2008,Estadual,Bom
+124,Praça Aldeota (124),Móvel,Antônio Bezerra,2008,Municipal,Degradado
+125,Palacete São Francisco (125),Natural,Parangaba,2008,Federal,Regular
+126,Farol de General Sampaio (126),Imaterial,Jacarecanga,2009,Estadual,Regular
+127,Teatro São Pedro (127),Natural,Otávio Bonfim,2009,Municipal,Degradado
+128,Farol de Benfica (128),Móvel,Praia de Iracema,2009,Municipal,Regular
+129,Farol de São Pedro (129),Móvel,Meireles,2009,Estadual,Bom
+130,Praça Dragão do Mar (130),Natural,Fátima,2010,Municipal,Degradado
+131,Cemitério de Iracema (131),Móvel,Otávio Bonfim,2010,Federal,Bom
+132,Teatro Fátima (132),Móvel,Otávio Bonfim,2010,Municipal,Bom
+133,Mercado de Iracema (133),Conjunto Urbano,Jacarecanga,2011,Federal,Bom
+134,Praça Mucuripe (134),Natural,Varjota,2012,Federal,Regular
+135,Cemitério de Santo Antônio (135),Móvel,Jacarecanga,2012,Estadual,Bom
+136,Mercado de Iracema (136),Conjunto Urbano,Praia de Iracema,2012,Municipal,Bom
+137,Cemitério de Santa Luzia (137),Conjunto Urbano,Meireles,2012,Federal,Regular
+138,Farol de Dragão do Mar (138),Imaterial,Parangaba,2012,Estadual,Regular
+139,Teatro Dragão do Mar (139),Conjunto Urbano,Jacarecanga,2013,Municipal,Bom
+140,Fortim de Dragão do Mar (140),Imóvel,Fátima,2014,Estadual,Bom
+141,Fortim de Aldeota (141),Móvel,Benfica,2014,Municipal,Degradado
+142,Museu de Dragão do Mar (142),Móvel,Praia de Iracema,2014,Municipal,Bom
+143,Igreja de Dragão do Mar (143),Móvel,Benfica,2014,Municipal,Degradado
+144,Palacete Mucuripe (144),Imóvel,Aldeota,2014,Municipal,Bom
+145,Mercado de Nossa Senhora da Assunção (145),Imóvel,Fátima,2015,Estadual,Degradado
+146,Museu de Benfica (146),Conjunto Urbano,Bom Jardim,2015,Federal,Regular
+147,Palacete Mucuripe (147),Natural,Maraponga,2015,Federal,Degradado
+148,Palacete Dragão do Mar (148),Imóvel,Parangaba,2015,Federal,Regular
+149,Casarão de Santa Luzia (149),Conjunto Urbano,Jacarecanga,2015,Federal,Bom
+150,Fortim de Iracema (150),Imóvel,Aldeota,2016,Municipal,Bom
+151,Farol de Fátima (151),Natural,Centro,2017,Municipal,Regular
+152,Mercado de Fátima (152),Móvel,Benfica,2017,Federal,Bom
+153,Teatro Nossa Senhora do Perpétuo Socorro (153),Imaterial,Messejana,2017,Municipal,Bom
+154,Palacete Nossa Senhora da Assunção (154),Conjunto Urbano,Jacarecanga,2017,Municipal,Regular
+155,Igreja de São Francisco (155),Imaterial,Antônio Bezerra,2018,Federal,Regular
+156,Farol de Nossa Senhora da Assunção (156),Natural,Antônio Bezerra,2019,Estadual,Bom
+157,Mercado de Parangaba (157),Móvel,Benfica,2019,Federal,Regular
+158,Igreja de Nossa Senhora do Perpétuo Socorro (158),Natural,Parangaba,2019,Estadual,Bom
+159,Casarão de Iracema (159),Imaterial,Parangaba,2020,Municipal,Degradado
+160,Museu de São José (160),Conjunto Urbano,Otávio Bonfim,2021,Federal,Regular
+161,Casa de Mucuripe (161),Conjunto Urbano,Parangaba,2021,Estadual,Degradado
+162,Casa de São Pedro (162),Imóvel,Otávio Bonfim,2021,Estadual,Bom
+163,Praça Santo Antônio (163),Conjunto Urbano,Praia de Iracema,2022,Estadual,Regular
+164,Farol de Dragão do Mar (164),Móvel,Maraponga,2022,Federal,Regular
+165,Igreja de Mucuripe (165),Natural,Praia de Iracema,2022,Municipal,Bom
+166,Palacete São Pedro (166),Imóvel,Messejana,2022,Federal,Regular
+167,Palacete São José (167),Natural,Parangaba,2023,Estadual,Bom
+168,Casa de Mucuripe (168),Conjunto Urbano,Jacarecanga,2023,Federal,Regular
+169,Fortim de Nossa Senhora do Perpétuo Socorro (169),Móvel,Benfica,2023,Municipal,Bom
+170,Casa de Benfica (170),Conjunto Urbano,Jacarecanga,2023,Federal,Regular
+171,Cemitério de General Sampaio (171),Imóvel,Otávio Bonfim,2024,Municipal,Bom
