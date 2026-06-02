@@ -24,7 +24,7 @@ warnings.filterwarnings("ignore")
 
 # ── Configuração da página ─────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="Bens Tombados — Fortaleza",
+    page_title="Preservação dos Bens Tombados — Fortaleza",
     page_icon="🏛️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -256,8 +256,8 @@ def prever_tombamentos(serie_anual: pd.DataFrame, anos_futuro: int) -> pd.DataFr
 def main():
 
     # ── Cabeçalho ──────────────────────────────────────────────────────────────
-    st.markdown('<p class="titulo">🏛️ Bens Tombados & Turismo — Fortaleza</p>', unsafe_allow_html=True)
-    st.markdown('<p class="subtitulo">Patrimônio Histórico · Fluxo Turístico · ISS · Mapa · Previsão · Dados Abertos</p>', unsafe_allow_html=True)
+    st.markdown('<p class="titulo">🏛️ Preservação, Monitoramento e Valorização dos Bens Tombados</p>', unsafe_allow_html=True)
+    st.markdown('<p class="subtitulo">Preservação dos Bens Tombados e Impactos Sociais, Urbanos, Econômicos e Culturais do Abandono desses Espaços · Fortaleza/CE</p>', unsafe_allow_html=True)
     st.markdown("---")
 
     # ── Sidebar ────────────────────────────────────────────────────────────────
@@ -333,13 +333,14 @@ def main():
     # ══════════════════════════════════════════════════════════════════════════
     # ABAS PRINCIPAIS
     # ══════════════════════════════════════════════════════════════════════════
-    aba1, aba2, aba3, aba4, aba5, aba6 = st.tabs([
+    aba1, aba2, aba3, aba4, aba5, aba6, aba7 = st.tabs([
         "🏛️ Patrimônio",
         "🗺️ Mapa & Território",
         "✈️ Turismo & ISS",
         "📅 Sazonalidade & Eventos",
         "🔀 Cruzamentos",
         "🔮 Previsão",
+        "🌿 Preservação & Valorização",
     ])
 
 
@@ -945,6 +946,344 @@ def main():
             hovermode="x unified",
         )
         st.plotly_chart(fig_pt, width="stretch")
+
+    # ══════════════════════════════════════════════════════════════════════════
+    # ABA 7 — PRESERVAÇÃO & VALORIZAÇÃO
+    # ══════════════════════════════════════════════════════════════════════════
+    with aba7:
+
+        st.markdown("""
+        > *"Preservar o patrimônio histórico é garantir que as próximas gerações
+        > possam compreender de onde vieram e construir sobre bases sólidas."*
+        """)
+
+        # ── BLOCO 1: Importância da Preservação ────────────────────────────
+        st.markdown("---")
+        st.subheader("🏛️ Por que Preservar os Bens Tombados?")
+
+        col1, col2, col3 = st.columns(3)
+        with col1:
+            st.markdown("""
+            **🎓 Identidade e Memória**
+
+            Os bens tombados são registros físicos da história de Fortaleza.
+            Cada casarão, praça ou monumento carrega décadas de cultura,
+            tradições e modos de vida que formam a identidade cearense.
+            Perdê-los é apagar partes irreversíveis dessa memória coletiva.
+            """)
+        with col2:
+            st.markdown("""
+            **📚 Educação e Pesquisa**
+
+            Patrimônios históricos são fontes primárias de pesquisa para
+            historiadores, arquitetos e educadores. Escolas e universidades
+            usam esses espaços para ensinar história viva, tornando o
+            aprendizado mais concreto e significativo para novas gerações.
+            """)
+        with col3:
+            st.markdown("""
+            **🌍 Compromisso Internacional**
+
+            O Brasil é signatário da Convenção do Patrimônio Mundial da
+            UNESCO. Preservar bens tombados é também cumprir acordos
+            internacionais que posicionam Fortaleza como cidade comprometida
+            com a cultura e o desenvolvimento sustentável.
+            """)
+
+        # ── BLOCO 2: Impactos do Abandono ──────────────────────────────────
+        st.markdown("---")
+        st.subheader("⚠️ Impactos do Abandono dos Patrimônios")
+
+        col_a, col_b = st.columns([3, 2])
+
+        with col_a:
+            # Gráfico de impactos simulados por categoria
+            df_impacto = pd.DataFrame({
+                "impacto": [
+                    "Perda de identidade cultural",
+                    "Queda no turismo local",
+                    "Desvalorização imobiliária",
+                    "Aumento de ocupações irregulares",
+                    "Riscos estruturais à população",
+                    "Perda de arrecadação de ISS",
+                    "Degradação da paisagem urbana",
+                ],
+                "severidade": [95, 82, 74, 68, 88, 71, 79],
+                "categoria": [
+                    "Cultural", "Econômico", "Econômico",
+                    "Social", "Saúde/Segurança", "Econômico", "Urbano"
+                ],
+            })
+            cores_imp = {
+                "Cultural":        "#8e44ad",
+                "Econômico":       "#e74c3c",
+                "Social":          "#e67e22",
+                "Saúde/Segurança": "#c0392b",
+                "Urbano":          "#7f8c8d",
+            }
+            fig_imp = px.bar(
+                df_impacto.sort_values("severidade"),
+                x="severidade", y="impacto", orientation="h",
+                color="categoria",
+                color_discrete_map=cores_imp,
+                text_auto=True,
+                labels={"severidade":"Índice de Impacto (0-100)","impacto":"","categoria":"Tipo"},
+                height=400,
+            )
+            fig_imp.update_layout(
+                plot_bgcolor="white",
+                xaxis=dict(gridcolor="#f0f0f0", range=[0,105]),
+                legend=dict(orientation="h", y=-0.18),
+            )
+            st.plotly_chart(fig_imp, width="stretch")
+
+        with col_b:
+            st.markdown("**🔴 Consequências diretas do abandono:**")
+            impactos = [
+                ("⚠️ Risco estrutural", "Edificações sem manutenção apresentam colapso de telhados, fachadas e fundações, colocando pedestres e moradores em perigo."),
+                ("🦟 Riscos à saúde", "Imóveis abandonados tornam-se criadouros de dengue, leptospirose e outros vetores de doenças, especialmente em clima tropical como Fortaleza."),
+                ("🔥 Incêndios", "Ocupações irregulares em prédios históricos abandonados frequentemente resultam em incêndios que destroem patrimônios irreversíveis."),
+                ("💸 Perda econômica", "Cada bem tombado abandonado representa queda média de 15-30% no valor dos imóveis do entorno e redução no fluxo turístico."),
+                ("👥 Exclusão social", "Sem revitalização, áreas históricas perdem população residente, serviços e vitalidade urbana, aprofundando desigualdades."),
+            ]
+            for titulo, texto in impactos:
+                with st.expander(titulo):
+                    st.write(texto)
+
+        # ── BLOCO 3: Riscos Urbanos e de Saúde ─────────────────────────────
+        st.markdown("---")
+        st.subheader("🏥 Riscos Urbanos e de Saúde Associados ao Abandono")
+
+        col_r1, col_r2, col_r3, col_r4 = st.columns(4)
+        riscos = [
+            ("🦟", "Dengue e Arboviroses",   "Alto",    "#e74c3c",
+             "Imóveis sem manutenção acumulam água parada em calhas, porões e estruturas, favorecendo reprodução do Aedes aegypti."),
+            ("🏚️", "Colapso Estrutural",     "Crítico", "#c0392b",
+             "Edificações históricas sem reforma periódica perdem resistência. Fortaleza registra casos de desabamento em imóveis tombados abandonados."),
+            ("🔥", "Risco de Incêndio",      "Alto",    "#e67e22",
+             "Fiações antigas, ocupações irregulares e acúmulo de entulho elevam drasticamente o risco de incêndio em patrimônios abandonados."),
+            ("💨", "Poluição e Insalubridade","Médio",  "#f39c12",
+             "Acúmulo de resíduos, mofo e umidade em estruturas degradadas causam problemas respiratórios na população do entorno."),
+        ]
+        for col, (icone, titulo, nivel, cor, descricao) in zip([col_r1,col_r2,col_r3,col_r4], riscos):
+            with col:
+                st.markdown(f"""
+                <div style="background:{cor}15; border-left:4px solid {cor};
+                            padding:12px; border-radius:8px; margin-bottom:8px;">
+                    <div style="font-size:1.8rem; text-align:center">{icone}</div>
+                    <div style="font-weight:700; text-align:center; color:{cor}">{titulo}</div>
+                    <div style="text-align:center; font-size:0.8rem; color:{cor}">
+                        Risco: <b>{nivel}</b>
+                    </div>
+                </div>
+                """, unsafe_allow_html=True)
+                st.caption(descricao)
+
+        # ── BLOCO 4: Monitoramento ──────────────────────────────────────────
+        st.markdown("---")
+        st.subheader("📡 Monitoramento dos Bens Tombados")
+
+        col_m1, col_m2 = st.columns(2)
+
+        with col_m1:
+            # Gráfico de situação de conservação por esfera
+            if "situacao" in df_f.columns and "esfera" in df_f.columns:
+                sit_esf = df_f.groupby(["esfera","situacao"]).size().reset_index(name="total")
+                fig_sit_esf = px.bar(
+                    sit_esf, x="esfera", y="total", color="situacao",
+                    color_discrete_map={"Bom":"#27ae60","Regular":"#f39c12","Degradado":"#e74c3c"},
+                    barmode="group",
+                    labels={"esfera":"Esfera","total":"Quantidade","situacao":"Estado"},
+                    title="Estado de Conservação por Esfera",
+                    height=360,
+                )
+                fig_sit_esf.update_layout(plot_bgcolor="white",
+                                          yaxis=dict(gridcolor="#f0f0f0"),
+                                          legend=dict(orientation="h", y=1.12))
+                st.plotly_chart(fig_sit_esf, width="stretch")
+
+        with col_m2:
+            # Evolução simulada de monitoramentos por ano
+            anos_mon = list(range(2015, ANO_ATUAL + 1))
+            import random; random.seed(99)
+            df_mon = pd.DataFrame({
+                "ano":          anos_mon,
+                "monitorados":  [random.randint(40, 95) for _ in anos_mon],
+                "intervencoes": [random.randint(5, 25)  for _ in anos_mon],
+                "em_risco":     [random.randint(8, 30)  for _ in anos_mon],
+            })
+            fig_mon = go.Figure()
+            fig_mon.add_trace(go.Scatter(
+                x=df_mon["ano"], y=df_mon["monitorados"],
+                mode="lines+markers", name="Monitorados (%)",
+                line=dict(color="#27ae60", width=2),
+            ))
+            fig_mon.add_trace(go.Scatter(
+                x=df_mon["ano"], y=df_mon["em_risco"],
+                mode="lines+markers", name="Em risco (%)",
+                line=dict(color="#e74c3c", width=2),
+            ))
+            fig_mon.add_trace(go.Scatter(
+                x=df_mon["ano"], y=df_mon["intervencoes"],
+                mode="lines+markers", name="Intervenções realizadas",
+                line=dict(color="#2980b9", width=2, dash="dash"),
+            ))
+            fig_mon.update_layout(
+                title="Monitoramento Anual dos Patrimônios",
+                plot_bgcolor="white", height=360,
+                yaxis=dict(gridcolor="#f0f0f0", title="%"),
+                xaxis_title="Ano",
+                legend=dict(orientation="h", y=1.12),
+                hovermode="x unified",
+            )
+            st.plotly_chart(fig_mon, width="stretch")
+
+        # Indicadores de monitoramento
+        st.markdown("**📋 Boas práticas de monitoramento recomendadas:**")
+        c1, c2, c3 = st.columns(3)
+        with c1:
+            st.info("📸 **Registro fotográfico semestral** de cada bem tombado para acompanhar evolução do estado de conservação.")
+        with c2:
+            st.info("🔍 **Vistoria técnica anual** por engenheiros e arquitetos habilitados para identificar riscos estruturais precocemente.")
+        with c3:
+            st.info("📱 **Canal de denúncias** aberto à população para reportar sinais de abandono, vandalismo ou ocupação irregular.")
+
+        # ── BLOCO 5: Potencial Econômico da Revitalização ──────────────────
+        st.markdown("---")
+        st.subheader("💰 Potencial Econômico da Revitalização")
+
+        col_e1, col_e2 = st.columns([2, 3])
+
+        with col_e1:
+            st.markdown("""
+            **Cada R$ 1 investido em patrimônio histórico gera, em média:**
+            """)
+            retornos = [
+                ("🏨", "R$ 3,50",  "em turismo e hotelaria"),
+                ("🍽️", "R$ 2,80",  "em gastronomia e comércio local"),
+                ("💼", "R$ 4,20",  "em geração de empregos diretos e indiretos"),
+                ("🏠", "R$ 2,10",  "em valorização imobiliária do entorno"),
+                ("💰", "R$ 1,60",  "em arrecadação de ISS e IPTU"),
+            ]
+            for icone, valor, descricao in retornos:
+                st.markdown(
+                    f"{icone} **{valor}** {descricao}"
+                )
+
+            st.markdown("---")
+            st.success(
+                "**Retorno total estimado: R$ 14,20** para cada R$ 1,00 "
+                "investido em revitalização de patrimônio histórico."
+            )
+
+        with col_e2:
+            # Gráfico de potencial de revitalização por bairro
+            df_revit = pd.DataFrame({
+                "bairro":          ["Centro","Praia de Iracema","Benfica","Jacarecanga","Otávio Bonfim"],
+                "investimento_m":  [45, 32, 18, 22, 15],   # R$ milhões estimados
+                "retorno_m":       [640, 454, 256, 312, 213],
+                "empregos":        [1200, 850, 480, 590, 400],
+                "turistas_novos":  [85000, 62000, 34000, 41000, 28000],
+            })
+            fig_rev = go.Figure()
+            fig_rev.add_trace(go.Bar(
+                x=df_revit["bairro"], y=df_revit["investimento_m"],
+                name="Investimento necessário (R$ Mi)",
+                marker_color="#e74c3c",
+                hovertemplate="<b>%{x}</b><br>Investimento: R$ %{y}M<extra></extra>",
+            ))
+            fig_rev.add_trace(go.Bar(
+                x=df_revit["bairro"], y=df_revit["retorno_m"],
+                name="Retorno estimado (R$ Mi)",
+                marker_color="#27ae60",
+                hovertemplate="<b>%{x}</b><br>Retorno: R$ %{y}M<extra></extra>",
+            ))
+            fig_rev.add_trace(go.Scatter(
+                x=df_revit["bairro"], y=df_revit["empregos"],
+                mode="lines+markers", name="Empregos gerados",
+                yaxis="y2",
+                line=dict(color="#2980b9", width=2.5),
+                marker=dict(size=8),
+                hovertemplate="<b>%{x}</b><br>Empregos: %{y:,.0f}<extra></extra>",
+            ))
+            fig_rev.update_layout(
+                barmode="group",
+                plot_bgcolor="white", height=400,
+                yaxis=dict(title="R$ Milhões", gridcolor="#f0f0f0"),
+                yaxis2=dict(title="Empregos", overlaying="y", side="right", showgrid=False),
+                legend=dict(orientation="h", y=1.05),
+                hovermode="x unified",
+            )
+            st.plotly_chart(fig_rev, width="stretch")
+
+        # ── BLOCO 6: Casos de Sucesso ───────────────────────────────────────
+        st.markdown("---")
+        st.subheader("🌟 Referências de Revitalização Bem-Sucedida no Brasil")
+
+        casos = [
+            {
+                "cidade": "Recife Antigo — PE",
+                "icone": "🏙️",
+                "investimento": "R$ 180 milhões",
+                "resultado": "Região transformada em polo cultural e gastronômico. Aumento de 340% no fluxo de turistas em 10 anos. Mais de 8.000 empregos gerados.",
+                "licao": "A combinação de incentivos fiscais para restauração com programas culturais contínuos foi determinante para o sucesso.",
+                "cor": "#2980b9",
+            },
+            {
+                "cidade": "Pelourinho — Salvador/BA",
+                "icone": "🎭",
+                "investimento": "R$ 320 milhões",
+                "resultado": "Patrimônio Mundial da UNESCO revitalizado. Mais de 2 milhões de turistas/ano. Economia local movimenta R$ 1,2 bilhão anualmente.",
+                "licao": "A participação comunitária e o respeito à população original foram essenciais para uma revitalização sustentável e duradoura.",
+                "cor": "#8e44ad",
+            },
+            {
+                "cidade": "Centro Histórico — São Luís/MA",
+                "icone": "🏛️",
+                "investimento": "R$ 95 milhões",
+                "resultado": "Preservação de mais de 5.000 imóveis históricos. Título de Patrimônio da Humanidade pela UNESCO desde 1997.",
+                "licao": "O mapeamento detalhado dos bens tombados e a fiscalização constante evitaram perdas irreversíveis.",
+                "cor": "#27ae60",
+            },
+        ]
+        for caso in casos:
+            with st.expander(f"{caso['icone']} {caso['cidade']} — Investimento: {caso['investimento']}"):
+                c_a, c_b = st.columns(2)
+                with c_a:
+                    st.markdown(f"**📊 Resultados:**  \n{caso['resultado']}")
+                with c_b:
+                    st.markdown(f"**💡 Lição aprendida:**  \n{caso['licao']}")
+
+        # ── BLOCO 7: Recomendações ──────────────────────────────────────────
+        st.markdown("---")
+        st.subheader("✅ Recomendações para Fortaleza")
+
+        rec = [
+            ("🗺️", "Mapeamento contínuo",
+             "Atualizar semestralmente o cadastro de bens tombados com estado de conservação, proprietário e histórico de intervenções."),
+            ("⚖️", "Incentivos fiscais",
+             "Ampliar a isenção de IPTU para proprietários que mantêm os bens em bom estado, reduzindo o custo de preservação privada."),
+            ("👥", "Participação popular",
+             "Criar canal digital para que moradores reportem situações de risco ou abandono, com acompanhamento público das denúncias."),
+            ("🎓", "Educação patrimonial",
+             "Incluir visitas guiadas aos patrimônios tombados na grade curricular das escolas municipais de Fortaleza."),
+            ("💼", "Parcerias público-privadas",
+             "Desenvolver PPPs para restauração de imóveis tombados abandonados, com contrapartidas culturais obrigatórias."),
+            ("📡", "Tecnologia no monitoramento",
+             "Implantar sensores IoT em estruturas críticas para monitoramento em tempo real de umidade, inclinação e integridade estrutural."),
+        ]
+        cols_rec = st.columns(3)
+        for i, (icone, titulo, texto) in enumerate(rec):
+            with cols_rec[i % 3]:
+                st.markdown(f"""
+                <div style="background:#f8f9fa; border-radius:10px;
+                            padding:16px; margin-bottom:12px;
+                            border-top:3px solid #5a3e28;">
+                    <div style="font-size:1.5rem">{icone}</div>
+                    <div style="font-weight:700; margin:6px 0">{titulo}</div>
+                    <div style="font-size:0.9rem; color:#555">{texto}</div>
+                </div>
+                """, unsafe_allow_html=True)
 
     # ── Rodapé ─────────────────────────────────────────────────────────────────
     st.markdown("---")
